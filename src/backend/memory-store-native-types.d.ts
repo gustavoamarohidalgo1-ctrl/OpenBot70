@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "./native-request";export type ValidatedMemoryText = NativeRecord <"ValidatedMemoryText">;export type RefusedChangesPrep = NativeRecord <"RefusedChangesPrep">;export type CommittedChangesPrep = NativeRecord <"CommittedChangesPrep">;export type PlannedEntry = NativeRecord <"PlannedEntry">;export type ProjectedEntry = NativeRecord <"ProjectedEntry">;

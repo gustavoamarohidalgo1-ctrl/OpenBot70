@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-request";import type {WorkflowGitHubChange , WorkflowGitHubFiles } from "./workflow-github-api";export type GitHubOutputPlanInput = NativeRecord <"GitHubOutputPlanInput", [WorkflowGitHubFiles ] >;export type GitHubOutputDecision = NativeRecord <"GitHubOutputDecision", [WorkflowGitHubChange ] >;

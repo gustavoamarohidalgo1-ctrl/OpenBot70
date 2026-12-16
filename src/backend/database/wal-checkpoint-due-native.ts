@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeLibrary } from "../native-request";const callNative = nativeLibrary ("database/wal-checkpoint-due") ;export const checkpointDueNative = (stopped : boolean , requested : boolean , commits : number , perCheckpoint : number , now : number , lastRequestAt : number , ) => callNative .select ("boolean", {op : "checkpointDue", stopped , requested , commits , perCheckpoint , now , lastRequestAt : Number .isFinite (lastRequestAt ) ?lastRequestAt : null , } ) ;

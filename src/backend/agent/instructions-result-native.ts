@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeInlineAdapter } from "../native-request";const callNative = nativeInlineAdapter ("agent/instructions-result", "openbot_native_instructions_result_v1") ;export const operations = callNative .exports ;export const agentContextJoinAllNative = (parts : readonly string [] ) => callNative .select ("text", {op : "agentContextJoinAll", input : {parts : [...parts ] } } ) ;

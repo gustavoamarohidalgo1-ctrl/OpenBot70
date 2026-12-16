@@ -1,0 +1,45 @@
+import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { isDynamicRecord } from "@openbot/contracts/runtime-values";
+import { operations as planContinuationOps } from "../src/backend/agent/plan-continuation-native";
+
+const outDir = join(import.meta.dir, "..", ".openbot-build", "closing-parts-native-e2e");
+mkdirSync(outDir, { recursive: true });
+
+interface CaseResult {
+  readonly name: string;
+  readonly pass: boolean;
+  readonly nativeUsed: boolean;
+}
+
+function parseNative(text: string | undefined): object | string | undefined {
+  return text === undefined ? undefined : JSON.parse(text);
+}
+const results: CaseResult[] = [];
+const native = parseNative(
+  planContinuationOps.closingPartsNative("First sentence. Second one?\nHere is the plan:\n- step one\n- step two"),
+);
+const closing = isDynamicRecord(native) && Array.isArray(native.closing) ? native.closing : undefined;
+results.push({
+  name: "closing-parts",
+  pass:
+    isDynamicRecord(native) &&
+    native.asksBeforeList === false &&
+    closing?.includes("step one") === true &&
+    closing?.includes("Here is the plan step one") === true,
+  nativeUsed: native !== undefined,
+});
+const failed = results.filter((entry) => !entry.pass);
+const report = {
+  total: results.length,
+  failed: failed.length,
+  nativeUsed: results.filter((entry) => entry.nativeUsed).length,
+  cases: results,
+};
+writeFileSync(join(outDir, "report.json"), JSON.stringify(report, null, 2));
+process.stdout.write(
+  `${JSON.stringify({ total: report.total, failed: report.failed, nativeUsed: report.nativeUsed }, null, 2)}\n`,
+);
+if (report.failed > 0) {
+  throw new Error(`${report.failed} closing parts case(s) differ. See ${join(outDir, "report.json")}`);
+}

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {NativeRecord } from "../../native-protocol";export interface WhatsAppSenderRules {ownNumber : boolean ;contacts : ReadonlyMap <string , string >;groups : ReadonlySet <string >;readOnly : ReadonlySet <string >;everyMessage : ReadonlySet <string >;} export type SenderDecision = {type : "allow"} |{type : "pair"} |{type : "save"} |{type : "ignore"} ;export type SenderFacts = NativeRecord <"SenderFacts">;

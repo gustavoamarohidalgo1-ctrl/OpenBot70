@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import{resolve}from"node:path";import{nativeAdapter}from"../native-request";const callNative=nativeAdapter("agent/provider-timeout-check",()=>resolve(__dirname,"../../native/target/release"));export const{isWslLauncherNative,settingsHasShellPathNative,isProviderTimeoutDecisionNative}=callNative.api;

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {EventFilter } from "@openbot/contracts/ipc-events";import {type NativeRecord } from "./native-request";export type RoutineFieldsTablesNative = NativeRecord <"RoutineFieldsTablesNative">;export type RoutineRunTablesNative = NativeRecord <"RoutineRunTablesNative">;export type RoutineWebhookTriggerNative = NativeRecord <"RoutineWebhookTriggerNative", [EventFilter ] >;

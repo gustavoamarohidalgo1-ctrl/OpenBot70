@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeLibrary } from "./native-request";const callNative = nativeLibrary ("browser-button-mask") ;const numberValue = (request : unknown ) : number |undefined => callNative .select ("number", request ) ;export function browserButtonMaskNative (button : string ) : 1|2|4|undefined {const value = numberValue ({op : "buttonMask", button } ) ;return value === 1 || value === 2 || value === 4 ?value : undefined ;}

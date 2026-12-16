@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeInlineAdapter } from "./native-request";const callNative = nativeInlineAdapter ("browser-proxy-parse", "openbot_native_browser_proxy_parse_v1") ;export const operations = callNative .exports ;export function socksAddressNative (host : string ) : number [] |null |undefined {const parsed = callNative .api .socksAddress .document <{bytes ?: number [] |null } >("object", host ) ;const bytes = parsed ?.bytes ;return bytes === null || Array .isArray (bytes ) ?bytes : undefined ;}

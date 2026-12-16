@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {requireNative } from "./native-request";import {piComputerUseGuideStepNative , piMcpServerNameNative } from "./pi-mcp-names-native";export const COMPUTER_USE_GUIDE_URI = "skill://cua-driver/SKILL.md";export const piMcpServerName = (kind : "external"|"local", name : string ) : string => requireNative (piMcpServerNameNative (kind , name ) ) ;export const piComputerUseGuideStep = () : string => requireNative (piComputerUseGuideStepNative () ) ;

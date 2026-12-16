@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type DynamicRecord } from "@openbot/contracts/runtime-values";import {Effect } from "effect";import type {NativeRecord } from "../native-protocol";import type {MessageSearchQuery } from "./conversation-message-search";export type NativeReply = NativeRecord <"NativeReply">;export interface NativeSearchHandle {readonly alive : () => boolean ;readonly run : (id : number , query : MessageSearchQuery ) => Effect .Effect <DynamicRecord [] , Error >;readonly close : () => Effect .Effect <void >;}

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-request";export type SkillToolSummaryNative = NativeRecord <"SkillToolSummaryNative">;export interface SkillToolDetailNative extends SkillToolSummaryNative {readonly files : string [] ;readonly instructions : string ;readonly examplePrompt ?: string ;} export type PendingSuggestionScanEntry = NativeRecord <"PendingSuggestionScanEntry">;

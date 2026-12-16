@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type AgentProviderId } from "@openbot/contracts/ipc";import type {ProviderSession } from "./provider-sessions";export interface ProviderSessionRowFields {readonly id : string ;readonly thread_id : string ;readonly provider : AgentProviderId ;readonly external_session_id : string ;readonly model : string ;readonly effort : string ;readonly state : ProviderSession ["state"] ;readonly created_at : string ;readonly updated_at : string ;readonly resume_cursor : string |null ;}

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-protocol";export type ProviderSessionsNativeSource = NativeRecord <"ProviderSessionsNativeSource">;export type SessionOperation = |"bindProviderSession"|"deactivateProviderSessions"|"updateProviderSessionConfig"|"saveThreadSummary"|"recordHostedSiteEvent"|"deleteEventsAndReceipt";

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {DynamicRecord } from "@openbot/contracts/runtime-values";import {requireNative } from "./native-request";import {extractJsonObjectNative } from "./structured-output-native";export class StructuredOutputError extends Error {} export function extractJsonObject (response : string ) : DynamicRecord {const native = requireNative (extractJsonObjectNative (response ) ) ;if (native === null ) throw new StructuredOutputError ("The provider returned no JSON object.") ;return native ;}

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-request";import type {AgentHistoryStep } from "./agent-history-queries";export type HistoryPlanConstants = NativeRecord <"HistoryPlanConstants">;export type PreparedSelection = NativeRecord <"PreparedSelection">;export type PreparedHistoryPlan = NativeRecord <"PreparedHistoryPlan", [AgentHistoryStep ] >;

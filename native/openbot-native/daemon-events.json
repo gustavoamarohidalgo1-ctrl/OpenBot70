@@ -1,0 +1,136 @@
+{
+  "events": {
+    "acp": {
+      "started": { "pid": { "number": true } },
+      "output": {},
+      "callback": { "callbackId": { "text": true }, "method": { "text": true }, "params": { "input": true } },
+      "stdout": { "line": { "text": true } },
+      "diagnostic": { "message": { "text": true } },
+      "lineTooLong": {},
+      "spawnError": { "message": { "text": true } },
+      "exit": { "code": { "nullableNumber": true }, "signal": { "nullableText": true } }
+    },
+    "acpState": {
+      "extNotification": { "method": { "text": true }, "params": { "input": true } },
+      "notification": { "method": { "text": true }, "params": { "input": true } },
+      "diagnostic": { "chunk": { "diagnostic": true } },
+      "protocolError": { "message": { "defaultText": "ACP protocol error." } },
+      "closed": {},
+      "exit": {},
+      "callback": { "callbackId": { "text": true }, "method": { "text": true }, "params": { "input": true } }
+    },
+    "claude": {
+      "stdout": { "data": { "text": true } },
+      "stderr": { "data": { "text": true } },
+      "exit": { "code": { "nullableNumber": true }, "signal": { "nullableText": true } }
+    },
+    "claudeState": {
+      "notification": { "method": { "text": true }, "params": { "input": true } },
+      "threadExit": { "threadId": { "text": true }, "error": { "recordOrEmpty": true } },
+      "diagnostic": { "message": { "text": true } },
+      "callback": { "callbackId": { "text": true }, "threadId": { "text": true }, "request": { "record": true } },
+      "exit": {}
+    },
+    "codex": {
+      "notification": { "method": { "text": true }, "params": { "input": true } },
+      "request": {
+        "id": { "id": true },
+        "method": { "text": true },
+        "params": { "input": true },
+        "signal": { "flag": true },
+        "aborted": { "flag": true }
+      },
+      "diagnostic": { "message": { "text": true } },
+      "toolAbort": { "id": { "id": true } },
+      "abandoned": { "threadId": { "text": true } },
+      "exit": { "message": { "text": true }, "detail": { "nullableText": true } }
+    },
+    "muse": {
+      "notification": { "method": { "text": true }, "params": { "input": true } },
+      "diagnostic": { "chunk": { "text": true } },
+      "protocolError": { "message": { "text": true } },
+      "serverRequest": { "id": { "id": true }, "method": { "text": true }, "params": { "input": true } },
+      "closed": {}
+    },
+    "museState": {
+      "notification": { "method": { "text": true }, "params": { "input": true } },
+      "diagnostic": { "chunk": { "text": true } },
+      "protocolError": {},
+      "exit": {},
+      "closed": {},
+      "abortRequest": { "daemonId": { "text": true } },
+      "serverRequest": {
+        "daemonId": { "text": true },
+        "kind": { "nullableText": true },
+        "threadId": { "defaultText": "" },
+        "turnId": { "nullableText": true },
+        "command": { "nullableText": true },
+        "reason": { "defaultText": "" },
+        "questions": { "questions": true }
+      },
+      "historyFragment": { "readId": { "text": true }, "fragment": { "history": true } }
+    },
+    "pi": {
+      "record": { "record": { "record": true } },
+      "diagnostic": { "message": { "text": true } },
+      "skippedLine": { "length": { "zero": true } },
+      "exit": {
+        "message": { "text": true },
+        "code": { "nullableNumber": true },
+        "signal": { "nullableText": true },
+        "plain": { "plain": true }
+      }
+    },
+    "piState": {
+      "notification": { "method": { "text": true }, "params": { "input": true } },
+      "threadExit": { "threadId": { "text": true }, "error": { "recordOrEmpty": true } },
+      "diagnostic": { "message": { "text": true } },
+      "callback": { "callbackId": { "text": true }, "threadId": { "text": true }, "record": { "record": true } },
+      "idleReleased": { "threadId": { "text": true } },
+      "cacheWrite": { "threadId": { "text": true }, "written": { "zero": true }, "writtenH": { "zero": true } },
+      "compactionEnd": { "threadId": { "text": true } },
+      "skippedLine": { "length": { "zero": true } }
+    },
+    "instructions": {}
+  },
+  "errors": {
+    "acp": { "fields": { "message": { "defaultText": "ACP daemon request failed." } } },
+    "acpState": {
+      "fallback": "ACP daemon request failed.",
+      "fields": {
+        "kind": { "text": true },
+        "message": { "text": true },
+        "code": { "optionalNumber": true },
+        "dataKind": { "alias": "data_kind" },
+        "data_kind": { "optionalText": true },
+        "data": { "input": true }
+      }
+    },
+    "muse": {
+      "fallback": "Muse daemon request failed.",
+      "fields": {
+        "kind": { "text": true },
+        "message": { "text": true },
+        "code": { "optionalNumber": true },
+        "dataKind": { "alias": "data_kind" }
+      }
+    },
+    "museState": {
+      "fallback": "Muse daemon request failed.",
+      "fields": {
+        "kind": { "text": true },
+        "message": { "text": true },
+        "code": { "optionalNumber": true },
+        "dataKind": { "alias": "data_kind" }
+      }
+    },
+    "instructions": {
+      "fields": {
+        "kind": { "defaultText": "transport" },
+        "message": { "defaultText": "Instructions daemon call failed." },
+        "reason": { "nullableText": true },
+        "operation": { "nullableText": true }
+      }
+    }
+  }
+}

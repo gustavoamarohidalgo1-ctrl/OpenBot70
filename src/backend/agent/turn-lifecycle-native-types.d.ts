@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-request";export type TurnMessageFields = NativeRecord <"TurnMessageFields">;export type ModelAtCapacityFields = NativeRecord <"ModelAtCapacityFields">;export type FailedTurnDeliveryFields = NativeRecord <"FailedTurnDeliveryFields">;export type NoResultNoteFields = NativeRecord <"NoResultNoteFields">;export type ThreadItemSnapshotFields = NativeRecord <"ThreadItemSnapshotFields">;

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {NativeRecord } from "../native-protocol";export type SkillLoadsRequest = |{op : "skillLoads";item : unknown ;filePaths : readonly unknown [] } |{op : "shownFileCommands";line : string } |{op : "skillFileCandidates";load : NativeRecord <"SkillFileCandidatesInput">["load"] ;joinedIsAbsolute : boolean ;base : string |null ;workspace : string |null ;folders : string [] ;homeSkillRoot : string ;homedir : string ;} ;

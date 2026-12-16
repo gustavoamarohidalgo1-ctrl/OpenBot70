@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type {RecordingFrameSizeNative } from "./browser-recorder-native-types";import {nativeInlineAdapter } from "./native-request";const callNative = nativeInlineAdapter ("browser-recorder", "openbot_native_browser_recorder_v1") ;export const operations = callNative .exports ;export const {startScriptNative , stopScriptNative , parseStoppedReasonNative , recordingFrameSizeNative } = callNative .api ;

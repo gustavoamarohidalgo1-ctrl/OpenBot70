@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {isAbsolute , relative , sep } from "node:path";import {isPathInsideNative } from "./path-containment-native";export function isPathInside (root : string , target : string ) : boolean {const nativeResult = isPathInsideNative (root , target ) ;if (nativeResult !== undefined && nativeResult !== null ) return nativeResult ;const path = relative (root , target ) ;return path === "" || (path !== ".." && !path .startsWith (`..${sep }`) && !isAbsolute (path ) ) ;}

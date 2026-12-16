@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-request";export type RatesInput = NativeRecord <"RatesInput">;export interface PriceInput {readonly source : string ;readonly verified ?: string |null ;readonly short : RatesInput ;readonly long ?: (RatesInput &{readonly from : number } ) |null ;readonly change ?: {readonly on : string ;readonly short : RatesInput } |null ;}

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {MessagePinner } from "@openbot/contracts/ipc";export type BadColumn = {kind : "badColumn";column : string } ;export type PinnedRowHead = {kind : "ok";threadId : string ;messageJson : string } |BadColumn ;export type PinnedRowTail = {kind : "ok";pinnedAt : string ;pinner : MessagePinner } |BadColumn ;export type PinnerDecision = {kind : "ok";pinner : MessagePinner } |BadColumn ;

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {ChannelMessage , ChannelTask } from "@openbot/contracts/ipc";import {type DynamicRecord } from "@openbot/contracts/runtime-values";export interface ChannelReplyInput {args : DynamicRecord ;agentId : string ;root : ChannelTask ;tasks : readonly ChannelTask [] ;target : ChannelMessage |null ;resultPosted : boolean ;available : (agentId : string ) => boolean ;}

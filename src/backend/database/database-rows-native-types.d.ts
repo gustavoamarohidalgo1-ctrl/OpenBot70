@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import protocol from "../../../native/openbot-native/protocol.json";import {type NativeRecord } from "../native-request";export type ColumnSet = Extract <keyof typeof protocol .responses , `columns.${string }`>;export type DatabaseRowShape = "record"|"array"|"other";export type DatabaseColumnNative = NativeRecord <"DatabaseColumnNative">;export type DatabaseEventRowNative = NativeRecord <"DatabaseEventRowNative">;export type DatabaseThreadRowNative = NativeRecord <"DatabaseThreadRowNative">;

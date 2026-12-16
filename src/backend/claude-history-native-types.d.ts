@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "./native-request";export type ClaudeTurnRowNative = NativeRecord <"ClaudeTurnRowNative">;export type ClaudeTurnMetadataNative = NativeRecord <"ClaudeTurnMetadataNative">;export type ClaudeTranscriptRowNative = NativeRecord <"ClaudeTranscriptRowNative">;export type ParsedRecordNative = NativeRecord <"ParsedRecordNative">;export type ClaudeHistoryPreparedNative = NativeRecord <"ClaudeHistoryPreparedNative">;

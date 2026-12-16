@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeAdapter } from "./native-request";import type {PiMcpStartFailure } from "./pi-mcp";const callNative = nativeAdapter ("pi-mcp-start-failures") ;export const piMcpStartFailuresNative = (message : string , keys : ReadonlyMap <string , string >, ) : PiMcpStartFailure [] |undefined => callNative .api .piMcpStartFailures (message , [...keys .entries () ] ) ;

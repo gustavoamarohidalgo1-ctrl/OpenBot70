@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {AgentThreadRecord } from "./agent-thread-store";export type ThreadDeleteGuardInput = {readonly mode : string ;readonly found : boolean ;readonly count : number } ;export type ThreadDeleteGuardResult = {readonly proceed : boolean } ;export type ThreadDeleteGuardResponse = {ok : true ;result : {value : ThreadDeleteGuardResult } } ;export type ThreadResponse = {ok : true ;result : {thread : AgentThreadRecord } } ;

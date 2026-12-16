@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type {TelegramOutputDecision , TelegramTriggerMessageSummary } from "./telegram-matching-native-types";import {nativeInlineAdapter } from "../native-request";const callNative = nativeInlineAdapter ("workflows/telegram-matching", "openbot_native_telegram_matching_v1") ;export const operations = callNative .exports ;

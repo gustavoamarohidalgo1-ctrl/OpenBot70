@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeInlineAdapter } from "./native-request";export const callNative = nativeInlineAdapter ("browser-card-fill", "openbot_native_browser_card_fill_v1") ;export const {expiryTextNative , browserCardAcceptsNative , browserCardFieldTextNative } = callNative .api ;export const KIND_FIELDS = ["connected", "secure", "origin", "tag", "type", "multiple", "disabled", "maxLength", "placeholder", "sendsGet", "network", ] as const ;

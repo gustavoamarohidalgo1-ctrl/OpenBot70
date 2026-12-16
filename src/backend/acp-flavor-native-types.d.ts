@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "./native-request";export type ErrorPrep = NativeRecord <"ErrorPrep">;export type ErrorPredicateKind = NativeRecord <"ErrorPredicateKind">;export type HermesTurnFailureFields = NativeRecord <"HermesTurnFailureFields">;export type HermesFailureCauseFields = NativeRecord <"HermesFailureCauseFields">;

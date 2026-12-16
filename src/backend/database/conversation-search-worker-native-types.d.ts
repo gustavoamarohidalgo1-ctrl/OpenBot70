@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type SearchWorkerRequest = |{op : "workerDataValid";isRecord : boolean ;databasePathIsString : boolean ;hasCancelFlag : boolean } |{op : "pragmaSql";busyTimeoutMs : number ;cacheSizeKib : number } |{op : "liveCheck";flag : number ;runningId : number } |{op : "failedMessage";isError : boolean ;message : string } ;

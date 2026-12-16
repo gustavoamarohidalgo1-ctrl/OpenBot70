@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../../native-request";export type WhatsAppMessageTextFieldsNative = NativeRecord <"WhatsAppMessageTextFieldsNative">;export type WhatsAppContextKindNative = NativeRecord <"WhatsAppContextKindNative">;export type WhatsAppContextFlagsNative = NativeRecord <"WhatsAppContextFlagsNative">;export type WhatsAppAssociationLevelNative = NativeRecord <"WhatsAppAssociationLevelNative">;

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "./native-request";export type SplitterStateName = "lead"|"inside"|"after"|"answer";export type LeadingThoughtNativeState = NativeRecord <"LeadingThoughtNativeState", [SplitterStateName ] >;export interface LeadingThoughtFeedNativeResult extends LeadingThoughtNativeState {readonly thought : string ;readonly answer : string ;} export interface LeadingThoughtReleaseNativeResult extends LeadingThoughtNativeState {readonly released : string ;}

@@ -1,0 +1,3 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type {McpServiceSignInData } from "./mcp-gateway-native-types";import {resolve } from "node:path";import {nativeAdapter ,nativeLibrary } from "../native-request";const callNative = nativeAdapter ("agent/mcp-gateway", () => resolve (__dirname , "../../native/target/release") ) ;export const operations = callNative .exports ;
+const direct=nativeLibrary("agent/mcp-gateway",()=>resolve(__dirname,"../../native/target/release"));const read=(o:unknown)=>{const r=direct.select("envelope",o);if(!r)throw new Error("Native operation is unavailable.");return JSON.parse(JSON.stringify(r));};export const q=(op:string,...args:unknown[])=>read({op,args});

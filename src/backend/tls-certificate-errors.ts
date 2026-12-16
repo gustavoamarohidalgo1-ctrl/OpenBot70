@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import{requireNative}from"./native-request";import{isCertificateNameMismatchCodeNative,isUntrustedCertificateCodeNative}from"./tls-certificate-errors-native";export const isUntrustedCertificateCode=(code:string):boolean=>requireNative(isUntrustedCertificateCodeNative(code));export const isCertificateNameMismatchCode=(code:string):boolean=>requireNative(isCertificateNameMismatchCodeNative(code));

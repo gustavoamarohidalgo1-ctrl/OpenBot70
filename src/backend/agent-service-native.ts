@@ -1,0 +1,3 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {DynamicRecord } from "@openbot/contracts/runtime-values";import {createNativeRequest,nativeDocument,nativeInlineAdapter,requireNative } from "./native-request";export const serviceNative = nativeInlineAdapter("agent-service","openbot_native_agent_service_v1");
+export const operations = serviceNative.exports;const callAgentService=createNativeRequest("openbot_agent_service","utf8_growing");export function agentServiceCall<T>(request:DynamicRecord):T{const result=callAgentService?.(request);if(!result||!("value"in result))throw new Error("Native operation is unavailable.");return requireNative(nativeDocument<{value:T}>("object",JSON.stringify(result))).value;}

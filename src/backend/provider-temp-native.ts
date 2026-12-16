@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeAdapter } from "./native-request";const callNative = nativeAdapter ("provider-temp") ;export const {tempEnvNative , diskSpaceRefusedNative } = callNative .api ;export const sweepPathsNative = (root : string , entries : readonly (readonly [string , readonly string [] ] ) [] , windows : boolean , ) => callNative .api .sweepPaths (root , windows , entries .map (([provider , runs ] ) => [provider , [...runs ] ] ) , ) ;

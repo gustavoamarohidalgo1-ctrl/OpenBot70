@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type {QuotaGroupFields , QuotaGroupInput , QuotaWindowFields , QuotaWindowInput , } from "./antigravity-usage-native-types";import {nativeInlineAdapter } from "./native-request";export const callNative = nativeInlineAdapter ("antigravity-usage", "openbot_native_antigravity_usage_v1") ;export const operations = callNative .exports ;

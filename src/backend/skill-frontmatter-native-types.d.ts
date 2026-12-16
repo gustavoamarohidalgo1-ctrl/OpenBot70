@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {NativeRecord } from "./native-protocol";export type SkillFrontmatterProblem = NativeRecord <"SkillFrontmatterProblem">;export type SkillFrontmatterChecked = |{description : string ;problem ?: undefined } |{description ?: string ;problem : SkillFrontmatterProblem } ;export type SkillFrontmatterItem = NativeRecord <"SkillFrontmatterItem">;

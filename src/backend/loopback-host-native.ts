@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeDocument , nativeStringFilter } from "./native-request";const callSmallChecks = nativeStringFilter ("openbot_native_small_checks_v1") ;export function isLoopbackNative (hostname : string ) : boolean |undefined {const result = nativeDocument <{value ?: unknown } >("object", callSmallChecks (JSON .stringify ({op : "isLoopback", hostname } ) ) , ) ;return typeof result ?.value === "boolean"?result .value : undefined ;}

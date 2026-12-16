@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type {DashboardCardBodyNative , EnvironmentEntryNative } from "./dashboard-refresher-native-types";import {nativeInlineAdapter } from "./native-request";export const callNativeObject = nativeInlineAdapter ("dashboard-refresher", "openbot_native_dashboard_refresher_v1") ;export const operations = callNativeObject .exports ;

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord , nativeAdapter } from "./native-request";const callNativeObject = nativeAdapter ("browser-recorder-permission") ;export const isRecorderTabCaptureNative = (input : NativeRecord <"IsRecorderTabCaptureInput">) : boolean |undefined => callNativeObject .api .isRecorderCapture (input .permission , input .securityOrigin , input .mediaTypes ?[...input .mediaTypes ] : null , input .captureStarting , ) ;

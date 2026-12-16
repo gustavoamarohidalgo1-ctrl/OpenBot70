@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import{requireNative}from"../native-request";import{chunkMarkdownNative}from"./messaging-chunks-native";export const chunkMarkdown=(text:string,limit:number):string[]=>requireNative(chunkMarkdownNative(text,limit));

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeAdapter } from "./native-request";const callNative = nativeAdapter ("kimi-sign-in-check") ;export const operations = callNative .exports ;export const {isManagedModelNative , signInRequiredStatusNative , refusedAfterEmptyNative , isTurnOutcomeNative , isLastingOutcomeNative , refusedAtStartNative , } = callNative .exports ;

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeAdapter } from "../native-request";const callNative = nativeAdapter ("crm/crm-source-store") ;export const {crmCutNative } = callNative .api ;export const crmSourceEmailsNative = (contactEmail : unknown , billingEmail : unknown ) => callNative .select ("strings", {op : "emails", values : [contactEmail ?? null , billingEmail ?? null ] } , "emails") ;

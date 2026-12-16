@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type {PopupScrubNative } from "./browser-state-url-native-types";import {nativeAdapter } from "./native-request";const callNative = nativeAdapter ("browser-state-url") ;export const operations = callNative .exports ;export const {isXOnboardingLandingNative , popupScrubAllNative , popupScrubNative , isPersistableDecisionNative } = callNative .exports ;

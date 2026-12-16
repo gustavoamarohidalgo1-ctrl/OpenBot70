@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeLibrary } from "./native-request";const callNative = nativeLibrary ("thread-event-compaction-run") ;const stringValue = (request : unknown ) : string |undefined => callNative .select ("text", request ) ;export function compactStepNative (result : unknown , batch : unknown ) : string |undefined {const value = stringValue ({op : "compactStep", result , batch } ) ;return value === ""?undefined : value ;}

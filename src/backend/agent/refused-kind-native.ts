@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {isDynamicRecord } from "@openbot/contracts/runtime-values";import {nativeLibrary } from "../native-request";const callNative = nativeLibrary ("agent/refused-kind") ;export function refusedKindAllNative (input : unknown ) : string |undefined {const result = callNative ({op : "refusedKindAll", input } ) ;if (result === undefined || !isDynamicRecord (result .value ) ) return undefined ;return typeof result .value .code === "string"?result .value .code : undefined ;}

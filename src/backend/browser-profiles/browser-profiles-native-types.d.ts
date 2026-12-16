@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-request";import type {BrowserProfileRecord } from "./browser-profile-store";import type {BrowserProxyRecord } from "./browser-proxy-store";export type BrowserProfileRecordDecision = NativeRecord <"BrowserProfileRecordDecision", [BrowserProfileRecord ] >;export type BrowserProxyRecordDecision = NativeRecord <"BrowserProxyRecordDecision", [BrowserProxyRecord ] >;export type AgentBrowserProfileViewResult = NativeRecord <"AgentBrowserProfileViewResult">;

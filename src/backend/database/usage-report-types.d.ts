@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import * as n0 from "@openbot/contracts/ipc";import type {DynamicRecord } from "@openbot/contracts/runtime-values";import type {NativeRecord } from "../native-protocol";export type UsageReportRows = NativeRecord <"UsageReportRows", [DynamicRecord ] >;export type UsageReportPlainRecord = NativeRecord <"UsageReportPlainRecord", [n0 .UsageTokens ] >;export type UsageReportPlainInput = NativeRecord <"UsageReportPlainInput", [n0 .HostAnalyticsInput , UsageReportPlainRecord ] >;

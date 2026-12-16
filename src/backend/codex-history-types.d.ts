@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {AgentClient } from "./agent-client";import {type NativeRecord } from "./native-request";import {type ThreadItem } from "./protocol";export type HistoryTurn = NativeRecord <"CodexHistoryTurn">;export type HistoryTurnPage = NativeRecord <"CodexHistoryTurnPage", [HistoryTurn ] >;export type HistoryItemPage = NativeRecord <"CodexHistoryItemPage", [ThreadItem ] >;export type Client = Pick <AgentClient , "request"|"running">;

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-request";import type {StoredWorkflowStep } from "./workflow-run-store";export type LatestEntry = NativeRecord <"LatestEntry">;export type StepInputs = {readonly graph : unknown ;readonly nodeId : string ;readonly latest : ReadonlyMap <string , StoredWorkflowStep >;} ;export type LoopInputs = StepInputs &{readonly loops : readonly string [] } ;

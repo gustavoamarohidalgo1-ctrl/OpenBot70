@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {runIdOriginsNative , untakenRunIdNative } from "./message-run-ids-native";import {requireNative , requireTruthyNative } from "./native-request";export const MAX_RUNS = 16;export const untakenRunId = (id : string , taken : ReadonlySet <string >) : string |null => requireNative (untakenRunIdNative (id , [...taken ] ) ) ;export const runIdOrigins = (id : string ) : string [] => requireTruthyNative (runIdOriginsNative (id ) ) ;

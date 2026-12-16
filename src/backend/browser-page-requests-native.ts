@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type {BrowserFinishedEntry , BrowserOpenEntry , BrowserPruneOpenEntry , } from "./browser-page-requests-native-types";import {nativeInlineAdapter } from "./native-request";const callNative = nativeInlineAdapter ("browser-page-requests", "openbot_native_browser_page_requests_v1") ;export const {browserPageWorkNative , browserPendingCountNative , browserPruneOpenNative , browserPruneFinishedNative } = callNative .api ;

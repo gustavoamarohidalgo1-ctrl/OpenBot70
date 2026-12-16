@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {isString } from "@openbot/contracts/runtime-values";import {nativeAdapter } from "../native-request";import {isRecord } from "../protocol";const callNative = nativeAdapter ("agent/client-browser-call") ;export function isClientBrowserCallNative (tool : string , args : unknown ) : boolean |undefined {if (!isRecord (args ) ) return undefined ;return callNative .api .clientBrowserCall (tool , isString (args .browser ) ?args .browser : null , isString (args .tabId ) ?args .tabId : null , ) ;}

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {resolve } from "node:path";import {createAsciiRequest } from "../native-ascii-request";export const {medianAllNative , clearFlatBackgroundAllNative } = createAsciiRequest ("openbot_clear_flat_background", () => resolve (__dirname , "../../native/target/release") , ) .operations ("workflows/clear-flat-background") ;

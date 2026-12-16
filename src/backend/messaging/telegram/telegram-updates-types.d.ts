@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {NativeRecord } from "../../native-protocol";import type {InboundAction , InboundMessage } from "../messaging-types";export type TelegramUpdateEvent = NativeRecord <"TelegramUpdateEvent", [InboundMessage , InboundAction ] >;export type TelegramRouteDecision = NativeRecord <"TelegramRouteDecision", [InboundMessage , InboundAction ] >;export type TelegramLink = NativeRecord <"TelegramLink">;export type TelegramReplyThreadKeySnapshot = NativeRecord <"TelegramReplyThreadKeySnapshot">;

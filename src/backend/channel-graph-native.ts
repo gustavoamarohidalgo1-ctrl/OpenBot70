@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeAdapter } from "./native-request";const callNative = nativeAdapter ("channel-graph") ;export const operations = callNative .exports ;export const dispatchOrderNative = (items : readonly {readonly running : boolean ;readonly answersPerson : boolean ;readonly queued : boolean } [] , ) : number [] |undefined => callNative .select ("numbers", {op : "dispatchOrder", items : [...items ] } ) ;

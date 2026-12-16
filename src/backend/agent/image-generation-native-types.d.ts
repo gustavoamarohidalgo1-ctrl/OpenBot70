@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-request";export type ImageGenerationInfoInput = NativeRecord <"ImageGenerationInfoInput">;export type ImageGenerationInfo = NativeRecord <"ImageGenerationInfo">;export type GeneratedImageDecodeError = "tooLarge"|"invalid"|"invalidOrTooLarge";export type GeneratedImageDecodeResult = NativeRecord <"GeneratedImageDecodeResult", [GeneratedImageDecodeError ] >;

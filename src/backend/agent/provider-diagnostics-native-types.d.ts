@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "../native-request";export type DiagnosticClassification = NativeRecord <"DiagnosticClassification">;export type AcpEchoState = NativeRecord <"AcpEchoState">;export interface AcpEchoResult extends AcpEchoState {readonly outcome : "ignored"|"pending"|"done";} export type DiagnosticClassification2 = NativeRecord <"DiagnosticClassification2">;

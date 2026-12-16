@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type NativeRecord } from "./native-request";export type QuotaWindowFields = NativeRecord <"QuotaWindowFields">;export type QuotaGroupFields = NativeRecord <"QuotaGroupFields", [QuotaWindowFields ] >;export type QuotaWindowInput = NativeRecord <"QuotaWindowInput">;export type QuotaGroupInput = NativeRecord <"QuotaGroupInput", [QuotaWindowInput ] >;

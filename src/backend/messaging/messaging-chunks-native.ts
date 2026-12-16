@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeInlineAdapter } from "../native-request";const callNative = nativeInlineAdapter ("messaging/messaging-chunks", "openbot_native_messaging_chunks_v1") ;export const {hardSplitNative } = callNative .api ;export function chunkMarkdownNative (text : string , limit : number ) : string [] |undefined {if (typeof text !== "string" || !Number .isInteger (limit ) || limit <= 8) return undefined ;return callNative .decode ("chunkMarkdownNative", {op : "chunkMarkdown", text , limit } ) ;}

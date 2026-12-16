@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {AttachmentKind , AttachmentPreviewKind } from "@openbot/contracts/ipc";import {type NativeRecord } from "./native-request";export type AttachmentMetadataKindNative = NativeRecord <"AttachmentMetadataKindNative", [AttachmentKind , AttachmentPreviewKind ] >;export type ManifestAttachmentNative = NativeRecord <"ManifestAttachmentNative", [AttachmentKind , AttachmentPreviewKind ] >;

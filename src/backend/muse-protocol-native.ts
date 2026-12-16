@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {MuseItem } from "./muse-protocol";import {nativeLibrary } from "./native-request";import type {ThreadItem } from "./protocol";const callNative = nativeLibrary ("muse-protocol") ;export const museThreadItemNative = (item : MuseItem ) : ThreadItem |undefined => callNative .decode ("museThreadItemNative", {op : "threadItem", item } ) ;

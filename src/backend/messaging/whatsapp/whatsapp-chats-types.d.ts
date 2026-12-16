@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {NativeRecord } from "../../native-protocol";import type {ContextEntry , MessageBody } from "../messaging-types";export interface RecentMessage extends ContextEntry {chatJid : string ;threadKey : string ;authorId : string ;} export type MessageKeyFacts = NativeRecord <"MessageKeyFacts">;export type MenuPost = NativeRecord <"WhatsappChatsMenuPost", [NonNullable <MessageBody ["buttons"] >] >;

@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {NativeRecord } from "../native-protocol";import * as n0 from "./storage-usage-queries";export type StorageUsageNativeSource = NativeRecord <"StorageUsageNativeSource">;export interface StorageThreadsNativeResult {readonly threads : n0 .StorageThread [] ;readonly sizes : ReadonlyMap <string , n0 .StorageThreadSize >;}

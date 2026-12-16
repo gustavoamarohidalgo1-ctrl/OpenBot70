@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeAdapter } from "../native-request";const callNative = nativeAdapter ("agent/attention-queue") ;export const operations = callNative .exports ;export function clipTextNative (text : string , limit : number ) : string |undefined {if (typeof text !== "string" || !Number .isInteger (limit ) || limit <0) return undefined ;return callNative .select ("text", {op : "clipText", text , limit } , "text") ;}

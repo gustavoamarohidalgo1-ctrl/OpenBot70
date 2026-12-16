@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import{nativeAdapter}from"./native-request";const callNative=nativeAdapter("provider-process-group");export const{isWslLauncherNative,settingsHasShellPathNative,processGroupEnabledNative,shouldTrackGroupNative}=callNative.api;

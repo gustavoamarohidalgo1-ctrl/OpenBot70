@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type {DiscordMentionSummary , DiscordOutputDecision , DiscordTriggerMessageSummary , } from "./discord-matching-native-types";import {nativeInlineAdapter } from "../native-request";const callNative = nativeInlineAdapter ("workflows/discord-matching", "openbot_native_discord_matching_v1") ;export const {discordEventDataNative2 , discordEventDataNative , discordTriggerMatchesNative , workflowDiscordPayloadNative , discordOutputPlanNative , } = callNative .api ;

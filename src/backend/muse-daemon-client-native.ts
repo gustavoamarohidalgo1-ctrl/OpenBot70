@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {nativeInlineAdapter } from "./native-request";const callNative = nativeInlineAdapter ("muse-daemon-client", "openbot_native_muse_daemon_client_v1") ;export const operations = callNative .exports ;export const stringListNative = (value : unknown ) : string [] |undefined => callNative .api .stringList (Array .isArray (value ) , Array .isArray (value ) ?[...value ] : [] ) ;

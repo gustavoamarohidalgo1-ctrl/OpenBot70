@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type RecordUsageDecision = {record : true ;params : string [] } |{record : false } ;export type AgentUsageRequest = |{op : "recordUsage";author : string ;status : string ;hasItemType : boolean ;itemType : string |null ;agentId : string ;messageId : string ;turnId : string |null ;provider : string ;model : string ;createdAt : string ;} |{op : "costBasis";provider : string ;keyOnlyProviders : readonly string [] } ;

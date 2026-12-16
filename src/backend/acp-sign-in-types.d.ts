@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import {type DynamicRecord } from "@openbot/contracts/runtime-values";export type AcpMessage = |{id : number ;method : "initialize"|"logout"|"authenticate"|AcpExtensionMethod ;params : DynamicRecord } |{id : unknown ;error : {code : number ;message : string } } ;export type AcpExtensionMethod = `_${string }`;export type AcpArgv = readonly string [] |((env : Readonly <Record <string , string |undefined >>) => readonly string [] ) ;export type SignInPageSite = "google"|"devin";

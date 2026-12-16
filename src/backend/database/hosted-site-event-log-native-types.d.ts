@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+export type JsonValue = string |number |boolean |null |JsonValue [] |{[key : string ] : JsonValue } ;export type HostedSiteEventLogRequest = |{op : "pendingCommandId";agentId : string ;operationId : string ;status : string } |{op : "activeCommandId";agentId : string ;operationId : string } |{op : "pendingTerminalEvent";value : {[key : string ] : JsonValue } } |{op : "activeConversationEvent";value : {[key : string ] : JsonValue } } ;

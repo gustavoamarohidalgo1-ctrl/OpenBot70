@@ -1,0 +1,2 @@
+// biome-ignore-all format assist/source/organizeImports: compact token layout
+import type {ChannelMessage } from "@openbot/contracts/ipc";import {type NativeRecord } from "./native-request";export interface HistoryMessagePartNative {readonly messageId : string ;readonly sequence : number ;readonly author : ChannelMessage ["author"] ;readonly offset : number ;readonly nextOffset : number |null ;readonly totalCharacters : number ;readonly text : string ;} export type AssignmentTextNative = NativeRecord <"AssignmentTextNative">;
